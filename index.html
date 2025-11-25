@@ -12,15 +12,20 @@
         p { line-height: 1.6; }
         .highlight { color: #e74c3c; font-weight: bold; }
     </style>
-
-   <script type="text/javascript" src="https://cdn.weglot.com/weglot.min.js"></script>
-<script>
-    Weglot.initialize({
-        api_key: 'wg_0b8bcdbad36007d51652cc8d1b578c587'
-    });
-</script>
+    
+    <script type="text/javascript" src="https://cdn.weglot.com/weglot.min.js"></script>
+    <script>
+        Weglot.initialize({
+            api_key: 'wg_0b8bcdbad36007d51652cc8d1b578c587',
+            // 原始语言设置为中文
+            originalLanguage: 'zh', 
+            // 目标语言只保留英文 (符合试用期限制)
+            destinationLanguages: ['en'] 
+        });
+    </script>
     </head>
 <body>
+
     <header>
         <h1>🎓 本地化工具作业演示 🌐</h1>
         <p>使用 Weglot 快速实现网站多语言</p>
@@ -37,7 +42,7 @@
             <span class="highlight">Weglot 如何无需后端开发即可轻松将静态 HTML 页面转换为多语言版本。</span>
         </p>
         <p>
-            **测试点：** 尝试切换到英文或法文，观察文本是否被自动翻译。如果成功，说明部署是正确的！
+            **测试点：** 尝试切换到英文，观察文本是否被自动翻译。如果成功，说明部署是正确的！
         </p>
     </div>
 
