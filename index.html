@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weglot 本地化演示网站</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px; background-color: #f4f7f9; color: #333; }
+        header { background-color: #2c3e50; color: white; padding: 20px; text-align: center; margin-bottom: 30px; }
+        h1 { margin: 0; font-size: 2.5em; }
+        .content { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        p { line-height: 1.6; }
+        .highlight { color: #e74c3c; font-weight: bold; }
+    </style>
+
+    <script type="text/javascript" src="https://cdn.weglot.com/weglot.min.js"></script>
+    <script>
+        Weglot.initialize({
+            api_key: 'wg_aa7e5f90ff8ab56cb5c87820437167d99',
+            // 设置原始语言为中文
+            originalLanguage: 'zh', 
+            // 设置目标语言为英文和法文 (你可以根据需要更改)
+            destinationLanguages: ['en', 'fr'] 
+        });
+    </script>
+    </head>
+<body>
+
+    <header>
+        <h1>🎓 本地化工具作业演示 🌐</h1>
+        <p>使用 Weglot 快速实现网站多语言</p>
+    </header>
+
+    <div class="content">
+        <h2>欢迎来到我的演示项目！</h2>
+        <p>
+            这段中文文本是我们的**原始内容**。Weglot 的工作就是自动检测并翻译页面上的所有文本。
+            请注意右上角或右下角出现的语言切换按钮。
+        </p>
+        <p>
+            本地化不仅仅是翻译，它还包括适应不同地区的文化和技术需求。我们的目标是向老师演示：
+            <span class="highlight">Weglot 如何无需后端开发即可轻松将静态 HTML 页面转换为多语言版本。</span>
+        </p>
+        <p>
+            **测试点：** 尝试切换到英文或法文，观察文本是否被自动翻译。如果成功，说明部署是正确的！
+        </p>
+    </div>
+
+    <footer>
+        <p style="text-align: center; margin-top: 30px; color: #7f8c8d;">&copy; 2025 学生作业演示</p>
+    </footer>
+
+</body>
+</html>
